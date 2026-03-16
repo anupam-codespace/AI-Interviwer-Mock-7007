@@ -51,37 +51,7 @@ To get a local copy up and running, follow these simple steps.
 - npm or yarn
 - A Google Gemini API Key. You can get one from [Google AI Studio](https://aistudio.google.com/app/apikey).
 
-### Installation
 
-1.  **Clone the repository:**
-
-    ```bash
-    git clone https://github.com/BikashAgarwala/my-ai-interviewer.git
-    cd my-ai-interviewer
-    ```
-
-2.  **Install NPM packages:**
-
-    ```bash
-    npm install
-    ```
-
-3.  **Set up environment variables:**
-    Create a file named `.env.local` in the root of your project and add your Gemini API key:
-
-    ```
-    GEMINI_API_KEY="YOUR_API_KEY_HERE"
-    ```
-
-4.  **Run the development server:**
-
-    ```bash
-    npm run dev
-    ```
-
-Open [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000) with your browser to see the result.
-
----
 
 ## 🏛️ Architectural Decisions
 
